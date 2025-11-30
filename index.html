@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Alluvi</title>
+
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link href="css/style2.css" rel="stylesheet"> <!-- Main CSS -->
+    </head>
+
+    <body>
+
+        <!-- HEADER -->
+        <div
+            class="w-100 bg-black text-center py-4 position-fixed top-0 start-0"
+            style="z-index:999;">
+            <div class="d-inline-flex bg-dark rounded-pill px-4 py-2">
+                <button class="btn btn-dark rounded-pill px-4 py-2 me-2">ALLUVI</button>
+                <button class="btn btn-dark rounded-pill px-4 py-2">Shop</button>
+            </div>
+        </div>
+
+        <!-- SPACE BELOW FIXED HEADER -->
+        <div style="height:140px;"></div>
+
+        <!-- HERO SECTION -->
+        <section class="alluvi-hero">
+            <h1 class="alluvi-title">
+                Advancing discovery<br>
+                through <span class="alluvi-gradient">Alluvi</span> research
+            </h1>
+
+            <p class="alluvi-text">
+                Alluvi Labs develops and evaluates<br>
+                premium peptides and supplements.
+            </p>
+
+            <p class="alluvi-small">
+                All products are produced exclusively<br>
+                for controlled research and development purposes.<br>
+                Not for human or veterinary consumption.
+            </p>
+        </section>
+        <section class="alluvi-phone-hero">
+
+            <div class="hero-inner">
+
+                <h1 class="hero-title">
+                    <span class="text-left">Alluvi</span>
+                    <span class="text-right">Labs</span>
+                </h1>
+
+                <div class="hero-phone-wrapper">
+
+                    <div class="phone-frame">
+                        <img src="images/handphone.webp"
+                            class="phone-frame-img">
+
+                        <div class="phone-screen-slider">
+                            <img src="images/phone2.svg" class="screen-img"
+                                id="screen0">
+                            <img src="images/phone0.png" class="screen-img"
+                                id="screen1">
+                            <img src="images/phone1.svg" class="screen-img"
+                                id="screen2">
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- BRAND SECTION -->
+        <section class="alluvi-brand-section">
+            <h1 class="alluvi-brand-title">
+                <span class="alluvi-gradient">Alluvi</span>
+                <span class="alluvi-gradient">Labs</span>
+            </h1>
+
+            <p class="alluvi-brand-subtitle">
+                Engineered for research<br>precision.
+            </p>
+        </section>
+        <section class="alluvi-combined-card-section">
+
+            <div class="container-8col">
+
+                <div class="row">
+
+                    <!-- CARD 1 — 8 COL -->
+                    <div class="col col-8">
+                        <div class="alluvi-card card-type-a">
+                            <div class="alluvi-card-inner">
+                                <img src="images/pen.jpg" class="card-img"
+                                    alt="Pen Box">
+                                <div class="card-body">
+                                    <h3 class="card-title">Retatrutide –
+                                        Pre-Filled Pen Evaluation</h3>
+                                    <p class="card-desc">
+                                        Part of Alluvi Labs' ongoing research
+                                        program into advanced GLP-1
+                                        multi-agonist compounds.<br><br>
+                                        Supplied in controlled batches for
+                                        analysis and stability
+                                        testing.<br><br>
+                                        Not for human or veterinary consumption.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 — 4 COL -->
+                    <div class="col col-4">
+                        <div class="alluvi-card card-type-a">
+                            <div class="alluvi-card-inner">
+                                <img src="images/app.png" class="card-img tall"
+                                    alt="App Mockup">
+                                <div class="card-body">
+                                    <h3 class="card-title">Track. Dose.
+                                        Progress.</h3>
+                                    <p class="card-desc">
+                                        Track wellness goals, log nutrition,
+                                        monitor progress, and stay consistent
+                                        with the Alluvi dashboard.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <!-- CARD 3 — 4 COL -->
+                    <div class="col col-4">
+                        <div class="alluvi-card card-type-a">
+                            <div class="alluvi-card-inner">
+                                <img src="images/supplement.png"
+                                    class="card-img" alt="Supplement Box">
+                                <div class="card-body">
+                                    <h3 class="card-title">Recovery Meets
+                                        Routine</h3>
+                                    <p class="card-desc">
+                                        Daily gummy supplements crafted for
+                                        sleep,
+                                        stress support, and recovery — delivered
+                                        in clean, delicious form.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 4 — 8 COL -->
+                    <div class="col col-8">
+                        <div class="alluvi-card card-type-b">
+                            <div class="alluvi-card-inner">
+                                <div class="card-body">
+                                    <h3 class="card-title">Power-Up in a
+                                        Gummy</h3>
+                                    <p class="card-desc">
+                                        A delicious way to fuel your body
+                                        with protein and creatine — no scoops,
+                                        no shakes, just results.
+                                    </p>
+                                </div>
+                                <img src="images/protein.jpg"
+                                    class="card-img-bottom" alt="Protein Box">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <script>
+document.querySelectorAll(".alluvi-card").forEach(card => {
+
+    const inner = card.querySelector(".alluvi-card-inner");
+
+    card.addEventListener("mousemove", e => {
+
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        const rotateX = ((y - rect.height / 2) / (rect.height / 2)) * 20;
+        const rotateY = ((rect.width / 2 - x) / (rect.width / 2)) * 20;
+
+        inner.style.transform =
+            `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.10)`;
+    });
+
+    card.addEventListener("mouseleave", () => {
+        inner.style.transform = "rotateX(0deg) rotateY(0deg) scale(1)";
+    });
+
+});
+</script>
+
+        <!-- DOSING SECTION -->
+        <section class="alluvi-dosing-section">
+
+            <div class="showcase-text">
+                <h1 class="alluvi-dosing-subtitle">Just precision dosing.</h1>
+
+                <p class="alluvi-dosing-text">
+                    Pens are supplied ready-to-use — no mixing, no
+                    guesswork.<br>
+                    Fixed pre-measured volumes ensure consistency for lab
+                    evaluation.<br>
+                    Not for human or veterinary consumption.
+                </p>
+            </div>
+
+            <!-- IMAGE STRIP -->
+            <div class="three-bg-wrapper">
+                <img src="images/left.png" class="bg-img" alt>
+                <img src="images/middle.png" class="bg-img" alt>
+                <img src="images/right.png" class="bg-img" alt>
+
+                <!-- PHONE MOCKUP -->
+                <div class="phone-wrapper">
+                    <img src="images/smart.png" class="phone-frame" alt>
+                </div>
+            </div>
+
+            <!-- ⭐ DIVIDER LINE ADDED HERE -->
+            <div class="dosing-divider"></div>
+
+            <!-- METRICS -->
+            <div class="metrics-section">
+                <h2>Track Metrics. Refine Research.</h2>
+                <p>
+                    Systems support structured logging, summarised
+                    measurements,<br>
+                    and consistency for controlled research programs.<br>
+                    Not for human or veterinary consumption.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- LABS SECTION -->
+        <section class="alluvi-labs-section">
+            <h1 class="alluvi-labs-title">Alluvi <span>Labs</span></h1>
+            <p class="alluvi-labs-sub">
+                Engineered for research<br>precision.
+            </p>
+        </section>
+
+        <section class="proven-section">
+
+            <div class="proven-scroll-container">
+
+                <!-- LEFT FIXED COLUMN -->
+                <div class="proven-left sticky-left">
+                    <h1 class="proven-title">
+                        Proven Data.<br>
+                        Backed by<br>
+                        Research.
+                    </h1>
+
+                    <p class="proven-desc">
+                        Published studies show GLP-1 multi-agonist performance
+                        under controlled testing conditions.<br>
+                        Alluvi supplies pens only for laboratory research.<br>
+                        Not for human or veterinary consumption.
+                    </p>
+
+                    <p class="proven-small">
+                        Figures are academic references only and not related to
+                        Alluvi products' effect.
+                    </p>
+                </div>
+
+                <!-- RIGHT SCROLLABLE STATS -->
+                <div class="proven-right scroll-content">
+
+                    <div class="stat-block">
+                        <div class="stat-left"><h2
+                                class="stat-number">22.5%</h2></div>
+                        <div class="stat-right">
+                            <h3 class="stat-title">loss in weight using
+                                Retatrutide</h3>
+                            <p class="stat-desc">Scientific reference based on
+                                published GLP-1 research.</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-block">
+                        <div class="stat-left"><h2
+                                class="stat-number">600</h2></div>
+                        <div class="stat-right">
+                            <h3 class="stat-title">Calorie reduction per
+                                day</h3>
+                            <p class="stat-desc">Measured in controlled
+                                studies.</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-block">
+                        <div class="stat-left"><h2
+                                class="stat-number">28%</h2></div>
+                        <div class="stat-right">
+                            <h3 class="stat-title">Reported increased
+                                energy</h3>
+                            <p class="stat-desc">Published study context
+                                only.</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-block">
+                        <div class="stat-left"><h2 class="stat-number">18.3
+                                KG</h2></div>
+                        <div class="stat-right">
+                            <h3 class="stat-title">Average weight loss (48
+                                weeks)</h3>
+                            <p class="stat-desc">Peer-reviewed GLP-1 data
+                                reference.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- WRAPPER CONTROLLING THE SCROLL RANGE -->
+        <div class="phone-sticky-wrapper">
+
+            <!-- SECTION 1 — APP COMING SOON -->
+            <section class="alluvi-app-section">
+
+                <h1 class="app-title">The Alluvi AI App is</h1>
+                <h2 class="app-subtitle">Coming Soon</h2>
+
+                <p class="app-desc">
+                    Track, manage, and optimize your time — all in one platform.
+                </p>
+
+                <div class="app-buttons">
+                    <a href="#" class="store-btn"><img
+                            src="images/appstore.svg"></a>
+                    <a href="#" class="store-btn"><img
+                            src="images/playstore.svg"></a>
+                </div>
+
+            </section>
+
+            <!-- STICKY PHONE SECTION -->
+            <div class="sticky-phone">
+                <img src="images/iphone-hand.png" class="sticky-phone-img"
+                    id="stickyPhone">
+                <img src="images/whitescreen.png" class="sticky-white-img">
+
+            </div>
+
+            <!-- SECTION 3 — EMPTY SPACE FOR SCROLL -->
+            <section class="research-platform-section">
+            </section>
+
+        </div>
+        <section class="research-platform-section-two">
+
+            <div class="container rp-container-8">
+
+                <h1 class="rp-title-two">
+                    More than peptides.<br>
+                    A Complete Research<br>
+                    Platform.
+                </h1>
+
+                <p class="rp-desc-two">
+                    Alluvi provides structured data collection and nutrition
+                    analysis.<br>
+                    Not for human or veterinary consumption.
+                </p>
+
+                <div class="row g-4">
+
+                    <!-- 3 Columns -->
+                    <div class="col-md-3">
+                        <div class="feature-card-two">
+                            <img src="images/box.png" class="feature-img-two">
+                            <h3 class="feature-title-two">Consistency is
+                                key</h3>
+                            <p class="feature-text-two">Monthly research supply
+                                boxes.</p>
+                        </div>
+                    </div>
+
+                    <!-- 6 Columns -->
+                    <div class="col-md-6">
+
+                        <div class="inner-card-wrapper">
+
+                            <!-- First Card (Text Only) -->
+                            <div class="feature-card-two">
+                                <h3 class="feature-title-two">Precision
+                                    Pens</h3>
+                                <p class="feature-text-two">Pre-filled
+                                    Retatrutide systems – sleek, pre-measured,
+                                    and designed for evaluation in controlled
+                                    research settings only.</p>
+                            </div>
+
+                            <!-- Second Card (Image Only) -->
+                            <div class="feature-card-two image-card">
+                                <img src="images/bglogo.png"
+                                    class="feature-img-wide-two">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 3 Columns -->
+                    <div class="col-md-3">
+                        <div class="feature-card-two">
+                            <h3 class="feature-title-two">Smart Tracking</h3>
+                            <img src="images/smart.png"
+                                class="feature-img-tall-two">
+                        </div>
+                    </div>
+
+                    <!-- Next Row -->
+                    <div class="col-md-4">
+                        <div class="feature-card-two">
+                            <img src="images/collagen.png"
+                                class="feature-img-two">
+                            <h3 class="feature-title-two">Supplement
+                                Support</h3>
+                            <p class="feature-text-two">Daily gummies for
+                                controlled study settings.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="feature-card-two">
+                            <img src="images/circle.webp"
+                                class="feature-img-two">
+                            <h3 class="feature-title-two">Science-Backed</h3>
+                            <p class="feature-text-two">Supplied strictly for
+                                R&D.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- JS FOR AUTO-HIDE PHONE -->
+        <script>
+document.addEventListener("scroll", () => {
+
+    const phone = document.getElementById("stickyPhone");
+    const hideSection = document.getElementById("hidePhoneSection");
+
+    const rect = hideSection.getBoundingClientRect();
+
+    // If Section 4 enters screen → hide phone
+    if (rect.top <= 200) {
+        phone.classList.add("hide-phone");
+    } else {
+        phone.classList.remove("hide-phone");
+    }
+
+});
+</script>
+
+        <!-- FOOTER -->
+        <footer class="py-5 bg-white text-dark">
+            <div class="container">
+                <div class="row text-center">
+
+                    <div class="col-md-3 mb-3">
+                        <img src="images/logo.svg" alt="ALLUVI Logo"
+                            style="width:120px;">
+                    </div>
+
+                    <div class="col-md-3 mb-3">
+                        <p class="mb-1">Shop</p>
+                        <p class="mb-1">About Us</p>
+                        <p class="fw-bold mb-1">Home</p>
+                    </div>
+
+                    <div class="col-md-3 mb-3">
+                        <p class="mb-1">Press Release</p>
+                        <p class="mb-1">Refund Policy</p>
+                        <p class="mb-1">Shipping Policy</p>
+                    </div>
+
+                    <div class="col-md-3 mb-3">
+                        <p class="mb-1">Privacy Policy</p>
+                        <p class="fw-bold mb-1">Terms Of Service</p>
+                        <p class="mt-3">Alluvi Healthcare ©2025</p>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+
+        <script>
+    const screens = [
+        document.getElementById("screen0"),
+        document.getElementById("screen1"),
+        document.getElementById("screen2")
+    ];
+
+    let lastIndex = 0;
+    let changeDistance = 150; // scroll per image change
+
+    window.addEventListener("scroll", () => {
+        let index = Math.floor(window.scrollY / changeDistance) % screens.length;
+
+        if (index !== lastIndex) {
+            screens[lastIndex].style.opacity = 0;
+            screens[index].style.opacity = 1;
+            lastIndex = index;
+        }
+    });
+</script>
+
+    </body>
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
