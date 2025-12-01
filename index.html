@@ -1,487 +1,1022 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alluvi</title>
+<!-- This site was created in Webflow. https://webflow.com -->
+<!-- Last Published: Sun Nov 30 2025 16:30:46 GMT+0000 (Coordinated Universal Time) -->
+<html data-wf-domain="www.alluvi.bz" data-wf-page="68922e37fb646dfb29e967df"
+    data-wf-site="68922e37fb646dfb29e967e3" lang="en">
 
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link href="css/style2.css" rel="stylesheet" />
-    <!-- Main CSS -->
-  </head>
-
-  <body>
-    <!-- HEADER -->
-    <div
-      class="w-100 bg-black text-center py-4 position-fixed top-0 start-0"
-      style="z-index: 999"
-    >
-        <div class="d-inline-flex bg-dark rounded-pill px-4 py-2">
-            <a href="index.html" class="btn btn-dark rounded-pill px-4 py-2 me-2">ALLUVI</a>
-            <a href="shop.html" class="btn btn-dark rounded-pill px-4 py-2">Shop</a>
-        </div>
-    </div>
-
-    <!-- SPACE BELOW FIXED HEADER -->
-    <div style="height: 140px"></div>
-
-    <!-- HERO SECTION -->
-    <section class="alluvi-hero">
-      <h1 class="alluvi-title">
-        Advancing discovery<br />
-        through <span class="alluvi-gradient">Alluvi</span> research
-      </h1>
-
-      <p class="alluvi-text">
-        Alluvi Labs develops and evaluates<br />
-        premium peptides and supplements.
-      </p>
-
-      <p class="alluvi-small">
-        All products are produced exclusively<br />
-        for controlled research and development purposes.<br />
-        Not for human or veterinary consumption.
-      </p>
-    </section>
-    <section class="alluvi-phone-hero">
-      <div class="hero-inner">
-        <h1 class="hero-title">
-          <span class="text-left">Alluvi</span>
-          <span class="text-right">Labs</span>
-        </h1>
-
-        <div class="hero-phone-wrapper">
-          <div class="phone-frame">
-            <img src="images/handphone.webp" class="phone-frame-img" />
-
-            <div class="phone-screen-slider">
-              <img src="images/phone2.svg" class="screen-img" id="screen0" />
-              <img src="images/phone0.png" class="screen-img" id="screen1" />
-              <img src="images/phone1.svg" class="screen-img" id="screen2" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BRAND SECTION -->
-    <section class="alluvi-brand-section">
-      <h1 class="alluvi-brand-title">
-        <span class="alluvi-gradient">Alluvi</span>
-        <span class="alluvi-gradient">Labs</span>
-      </h1>
-
-      <p class="alluvi-brand-subtitle">
-        Engineered for research<br />precision.
-      </p>
-    </section>
-    <section class="alluvi-combined-card-section">
-      <div class="container-8col">
-        <div class="row">
-          <!-- CARD 1 — 8 COL -->
-          <div class="col col-8">
-            <div class="alluvi-card card-type-a">
-              <div class="alluvi-card-inner">
-                <img src="images/pen.jpg" class="card-img" alt="Pen Box" />
-                <div class="card-body">
-                  <h3 class="card-title">
-                    Retatrutide – Pre-Filled Pen Evaluation
-                  </h3>
-                  <p class="card-desc">
-                    Part of Alluvi Labs' ongoing research program into advanced
-                    GLP-1 multi-agonist compounds.<br /><br />
-                    Supplied in controlled batches for analysis and stability
-                    testing.<br /><br />
-                    Not for human or veterinary consumption.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- CARD 2 — 4 COL -->
-          <div class="col col-4">
-            <div class="alluvi-card card-type-a">
-              <div class="alluvi-card-inner">
-                <img
-                  src="images/app.png"
-                  class="card-img tall"
-                  alt="App Mockup"
-                />
-                <div class="card-body">
-                  <h3 class="card-title">Track. Dose. Progress.</h3>
-                  <p class="card-desc">
-                    Track wellness goals, log nutrition, monitor progress, and
-                    stay consistent with the Alluvi dashboard.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="row">
-          <!-- CARD 3 — 4 COL -->
-          <div class="col col-4">
-            <div class="alluvi-card card-type-a">
-              <div class="alluvi-card-inner">
-                <img
-                  src="images/supplement.png"
-                  class="card-img"
-                  alt="Supplement Box"
-                />
-                <div class="card-body">
-                  <h3 class="card-title">Recovery Meets Routine</h3>
-                  <p class="card-desc">
-                    Daily gummy supplements crafted for sleep, stress support,
-                    and recovery — delivered in clean, delicious form.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- CARD 4 — 8 COL -->
-          <div class="col col-8">
-            <div class="alluvi-card card-type-b">
-              <div class="alluvi-card-inner">
-                <div class="card-body">
-                  <h3 class="card-title">Power-Up in a Gummy</h3>
-                  <p class="card-desc">
-                    A delicious way to fuel your body with protein and creatine
-                    — no scoops, no shakes, just results.
-                  </p>
-                </div>
-                <img
-                  src="images/protein.jpg"
-                  class="card-img-bottom"
-                  alt="Protein Box"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <script>
-      document.querySelectorAll(".alluvi-card").forEach((card) => {
-        const inner = card.querySelector(".alluvi-card-inner");
-
-        card.addEventListener("mousemove", (e) => {
-          const rect = card.getBoundingClientRect();
-          const x = e.clientX - rect.left;
-          const y = e.clientY - rect.top;
-
-          const rotateX = ((y - rect.height / 2) / (rect.height / 2)) * 20;
-          const rotateY = ((rect.width / 2 - x) / (rect.width / 2)) * 20;
-
-          inner.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.10)`;
+    <head>
+        <meta charset="utf-8" />
+        <title>Alluvi</title>
+        <meta content="Discover Alluvi" name="description" />
+        <meta content="Alluvi" property="og:title" />
+        <meta content="Discover Alluvi" property="og:description" />
+        <meta content="Alluvi" property="twitter:title" />
+        <meta content="Discover Alluvi" property="twitter:description" />
+        <meta property="og:type" content="website" />
+        <meta content="summary_large_image" name="twitter:card" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <meta content="Webflow" name="generator" />
+        <link
+            href="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/css/alluvi-labss-3ab2473465fd07fd992a1d5ade.webflow.shared.8d45399c9.css"
+            rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link href="https://fonts.gstatic.com" rel="preconnect"
+            crossorigin="anonymous" />
+        <script
+            src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
+            type="text/javascript"></script>
+        <script type="text/javascript">
+        WebFont.load({
+            google: {
+                families: ["Manrope:200,300,regular,500,600,700,800", "Inter:200,300,regular,500,600"]
+            }
         });
+    </script>
+        <script type="text/javascript">
+        ! function(o, c) {
+            var n = c.documentElement,
+                t = " w-mod-";
+            n.className += t + "js", ("ontouchstart" in o || o.DocumentTouch && c instanceof DocumentTouch) && (n.className += t + "touch")
+        }(window, document);
+    </script>
+        <link
+            href="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96897_Favricon.png"
+            rel="shortcut icon" type="image/x-icon" />
+        <link
+            href="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968b3_Webclip.png"
+            rel="apple-touch-icon" />
+        <!-- Google tag (gtag.js) -->
+        <script async
+            src="https://www.googletagmanager.com/gtag/js?id=G-46K8JPHXJY"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
 
-        card.addEventListener("mouseleave", () => {
-          inner.style.transform = "rotateX(0deg) rotateY(0deg) scale(1)";
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-46K8JPHXJY');
+    </script>
+        <script type="text/javascript">
+        window.__WEBFLOW_CURRENCY_SETTINGS = {
+            "currencyCode": "GBP",
+            "symbol": "£",
+            "decimal": ".",
+            "fractionDigits": 2,
+            "group": ",",
+            "template": "{{wf {\"path\":\"symbol\",\"type\":\"PlainText\"} }} {{wf {\"path\":\"amount\",\"type\":\"CommercePrice\"} }} {{wf {\"path\":\"currencyCode\",\"type\":\"PlainText\"} }}",
+            "hideDecimalForWholeNumbers": false
+        };
+    </script>
+    </head>
+
+    <body>
+        <div data-animation="default" class="navbar w-nav" data-easing2="ease"
+            data-easing="ease" data-collapse="medium" role="banner"
+            data-no-scroll="1" data-duration="500" data-doc-height="1">
+            <div class="container nav-container">
+                <div class="nav-menu-container"><a href="/" aria-current="page"
+                        class="brand w-nav-brand w--current"><img
+                            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9689b_Alluvi%20logo%202%20white.png"
+                            loading="lazy"
+                            sizes="(max-width: 479px) 98vw, (max-width: 767px) 99vw, (max-width: 1326px) 100vw, 1326px"
+                            srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9689b_Alluvi%2520logo%25202%2520white-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9689b_Alluvi%2520logo%25202%2520white-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9689b_Alluvi%20logo%202%20white.png 1326w"
+                            alt class="brand-image" /></a>
+                    <div
+                        class="nav-link-active-holder shop">
+                        <a href="shop.html"
+                            class="nav-link-holder w-inline-block">
+                            <div class="nav-link-text-holder">
+                                <div class="nav-link-text">Shop</div>
+                            </div>
+                        </a>
+
+                    </div>
+                    <nav role="navigation" id="Desktop-mobile"
+                        class="nav-menu-desktop w-nav-menu">
+                        <div class="nav-link">
+                            <div class="nav-link-active-holder"><a
+                                    href="#experince"
+                                    class="cricle-active-holder w-inline-block"></a></div>
+                            <div class="nav-link-active-holder"><a
+                                    href="#integration"
+                                    class="cricle-active-holder w-inline-block"></a></div><a
+                                href="/" aria-current="page"
+                                class="cricle-active-holder w-inline-block w--current"></a></div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <div data-w-id="bbb1681c-62a0-7375-a529-1c7bec5a4a0e" class="section">
+            <div class="container no-paddings">
+                <div class="hero-section div-block-5">
+                    <div class="section-hero">
+                        <div class="main-hero-container">
+                            <div class="small-container">
+                                <div class="main-text-center">
+                                    <div class="div-block-4">
+                                        <h1
+                                            class="main-heading"><strong>Advancing
+                                                discovery through </strong>
+                                            <span
+                                                class="text-gradient-2">Alluvi</span>
+                                            research</h1>
+                                    </div>
+                                    <div class="w-layout-grid grid-10-columns">
+                                        <p
+                                            id="w-node-_6017496f-b567-cee1-8497-55314a28c2cf-653f31ef"
+                                            class="h2-hero-description">Alluvi
+                                            Labs develops and
+                                            evaluates<br />premium peptides and
+                                            supplements.<br />‍<br />All
+                                            products are produced
+                                            exclusively<br />for controlled
+                                            research and development purposes,
+                                            guided by science.<br />Not for
+                                            human or
+                                            veterinary consumption.<br /></p>
+                                        <div
+                                            class="download-badge-holder-3"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="home-hero-container">
+                            <div class="hero-text-sticky">
+                                <div class="h2-hero-text-holder">
+                                    <div class="hero-text-holder-1">
+                                        <h1
+                                            data-w-id="6017496f-b567-cee1-8497-55314a28c2d6"
+                                            class="main-hero-text _1">Alluvi</h1>
+                                    </div>
+                                    <div class="hero-text-line"></div>
+                                    <div class="main-hero-text-holder">
+                                        <h1 class="main-hero-text _2"> Labs</h1>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                data-w-id="6017496f-b567-cee1-8497-55314a28c2dc"
+                                class="hero-product-demo">
+                                <div class="product-demo-sticky">
+                                    <div class="product-phone-image-container">
+                                        <div class="product-container">
+                                            <div
+                                                class="product-phone-image-holder"><img
+                                                    sizes="(max-width: 2475px) 100vw, 2475px"
+                                                    srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96917_Holding-iPhone-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96917_Holding-iPhone-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96917_Holding-iPhone-p-1080.png 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96917_Holding-iPhone-p-1600.png 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96917_Holding-iPhone-p-2000.png 2000w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96917_Holding-iPhone.webp 2475w"
+                                                    alt="App Webflow Template -
+Black Zero - Created by Wedoflow.com and Azwedo.com"
+                                                    src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96917_Holding-iPhone.webp"
+                                                    loading="lazy"
+                                                    class="product-phone-image" />
+                                                <div
+                                                    class="product-phone-content"><img
+                                                        loading="lazy"
+                                                        src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968f7_Welcome.svg"
+                                                        alt
+                                                        class="product-phone-demo-image _1" /><img
+                                                        loading="lazy"
+                                                        src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96911_Dashboard.svg"
+                                                        alt
+                                                        class="product-phone-demo-image _2" /><img
+                                                        loading="lazy"
+                                                        src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68acadb2336dca872b5e7200_%F0%9F%93%B1%20Lock%20Screenalluvi.png"
+                                                        alt
+                                                        class="iphone-lock-screen-image" /></div>
+                                            </div>
+                                        </div>
+                                        <div class="hero-gradient-holder">
+                                            <div
+                                                class="hero-gradient-box"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="experince" class="section">
+            <div class="container">
+                <div class="product-section">
+                    <div class="center-title">
+                        <div class="title-holder">
+                            <h1 class="title">Engineered for research
+                                precision.</h1>
+                        </div>
+                    </div>
+                    <div class="div-block-8">
+                        <div data-w-id="8a01485a-f783-d8eb-0bb5-4bf7b065b70b"
+                            class="div-block-7">Wholesale With Alluvi</div>
+                    </div>
+                    <div style="opacity:1"
+                        class="form-block-2 popupform wholesale w-form">
+                        <form id="wf-form-Distribute-with-aluvi"
+                            name="wf-form-Distribute-with-aluvi"
+                            data-name="Distribute with aluvi" method="get"
+                            data-wf-page-id="68922e37fb646dfb29e967df"
+                            data-wf-element-id="0e16f6bb-646c-76e0-570d-6c91a93c68e1"><label
+                                for="Email-4" class="field-label">Email
+                                Address</label><input
+                                class="text-field inputfield w-input"
+                                maxlength="256" name="Email" data-name="Email"
+                                placeholder type="email" id="Email-4" /><label
+                                for="Mobile" class="field-label-2">Mobile
+                                Number</label><input
+                                class="text-field inputfield w-input"
+                                maxlength="256" name="Mobile" data-name="Mobile"
+                                placeholder type="text" id="Mobile" /><label
+                                for="Expected-first-order-amount"
+                                class="field-label-2">Expected first order
+                                amount</label><input
+                                class="text-field-2 inputfield w-input"
+                                maxlength="256"
+                                name="Expected-first-order-amount"
+                                data-name="Expected first order amount"
+                                placeholder type="text"
+                                id="Expected-first-order-amount"
+                                required /><label
+                                for="How-many-pens-orders-per-month"
+                                class="field-label-2">How many pens orders per
+                                month</label><input class="text-field-3 w-input"
+                                maxlength="256"
+                                name="How-many-pens-orders-per-month"
+                                data-name="How many pens orders per month"
+                                placeholder type="text"
+                                id="How-many-pens-orders-per-month"
+                                required /><input type="submit"
+                                data-wait="Please wait..."
+                                class="submit-button w-button"
+                                value="Submit" /></form>
+                        <div class="success-message-2 w-form-done">
+                            <div class="text-block-16">Thank you for your
+                                submission!<br /><br />For wholesale
+                                distribution, please message our team directly
+                                on WhatsApp</div><a
+                                href="https://wa.me/+447440452840"
+                                target="_blank"
+                                class="button-6 w-button">Contact
+                                Wholesale</a></div>
+                        <div
+                            class="error-message-4 w-form-fail">
+                            <div class="text-block-17">Oops! Something went
+                                wrong while submitting the form.</div>
+                        </div>
+                    </div>
+                    <div class="experience-cards-holder">
+                        <div class="experience-grid">
+                            <div
+                                id="w-node-_1261dedf-b3c9-2162-53e7-29ae1d8c7955-29e967df"
+                                class="experience-wrapper">
+                                <div
+                                    id="w-node-c9a3eb7f-e26e-bb52-e19d-39f848eddb94-29e967df"
+                                    data-w-id="c9a3eb7f-e26e-bb52-e19d-39f848eddb94"
+                                    class="experience-card">
+                                    <div class="light-wrapper-in-front">
+                                        <div class="light">
+                                            <div class="light-outside"></div>
+                                        </div>
+                                    </div>
+                                    <a href="/shop.html"
+                                        class="link-block-3 w-inline-block">
+                                        <div class="experience-card-content">
+                                            <div
+                                                class="experience-card-image-holder"><img
+                                                    src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68c15d32a8bcabddb025ac62_Retatrutide%205MG%20With%20Pen%20(1).jpg"
+                                                    loading="lazy" alt
+                                                    class="experience-card-image" />
+                                                <div
+                                                    class="experience-gradient"></div>
+                                            </div>
+                                            <div
+                                                class="experience-card-text-holder">
+                                                <div
+                                                    class="card-title"><strong><em
+                                                            class="italic-text-2">Retatrutide
+                                                            – Pre-Filled Pen
+                                                            Evaluation</em></strong></div>
+                                                <div
+                                                    class="experience-paragraph-holder">
+                                                    <p><em>Part of Alluvi Labs’
+                                                            ongoing research
+                                                            program into
+                                                            advanced GLP-1
+                                                            multi-agonist
+                                                            compounds.<br />This
+                                                            formulation is
+                                                            supplied in
+                                                            controlled batches
+                                                            for laboratory
+                                                            analysis of
+                                                            stability, compound
+                                                            behaviour, and
+                                                            injector system
+                                                            performance.<br />Not
+                                                            for human or
+                                                            veterinary
+                                                            consumption.</em></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </a>
+                                    <div class="light-wrapper">
+                                        <div class="light">
+                                            <div class="light-inside"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                id="w-node-_8c828c4b-063f-f20f-6482-b138be2c6dbe-29e967df"
+                                class="experience-wrapper">
+                                <div
+                                    id="w-node-_7c769986-af35-2c7e-a088-51a92c6e6099-29e967df"
+                                    class="experience-card">
+                                    <div class="light-wrapper-in-front">
+                                        <div class="light">
+                                            <div class="light-outside"></div>
+                                        </div>
+                                    </div>
+                                    <div class="light-wrapper">
+                                        <div class="light">
+                                            <div class="light-inside"></div>
+                                        </div>
+                                    </div>
+                                    <a href="#App-coming-soon"
+                                        class="link-block-4 w-inline-block">
+                                        <div class="experience-card-content">
+                                            <div
+                                                class="experience-card-image-holder _02 desktop"><img
+                                                    src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968b9_Home%20screen.png"
+                                                    loading="lazy" width="70"
+                                                    height="400" alt
+                                                    class="experience-card-image iphone-screen-2-plus" /></div>
+                                            <div
+                                                class="experience-card-text-holder _02">
+                                                <div
+                                                    class="experience-paragraph-holder">
+                                                    <div
+                                                        class="card-title"><em>Track.
+                                                            Dose.
+                                                            Progress.</em></div>
+                                                    <p class="paragraph"><em>The
+                                                            Alluvi app supports
+                                                            wellness goals with
+                                                            smart tracking, log
+                                                            nutrition, monitor
+                                                            weight, and stay
+                                                            consistent through a
+                                                            modern mobile
+                                                            dashboard.</em></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div
+                                id="w-node-_7c369291-b38e-0008-5e70-efcc18461d4c-29e967df"
+                                class="experience-wrapper">
+                                <div
+                                    id="w-node-_7c369291-b38e-0008-5e70-efcc18461d4d-29e967df"
+                                    class="experience-card">
+                                    <a href="/product/monthly-box"
+                                        class="link-block-5 w-inline-block">
+                                        <div class="experience-card-content">
+                                            <div
+                                                class="experience-card-image-holder smaller"><img
+                                                    src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968e6_Welcome%20box.png"
+                                                    loading="lazy" alt
+                                                    height="Auto"
+                                                    class="experience-card-image" /></div>
+                                            <div
+                                                class="experience-card-text-holder _02">
+                                                <div class="card-title">Recovery
+                                                    Meets Routine</div>
+                                                <div
+                                                    class="experience-paragraph-holder">
+                                                    <p><em><sub>Daily gummy
+                                                                supplements
+                                                                crafted for
+                                                                sleep, stress
+                                                                support, and
+                                                                muscle recovery
+                                                                – for rest and
+                                                                protein for
+                                                                strength, all in
+                                                                a clean,
+                                                                delicious
+                                                                form.</sub></em></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </a>
+                                    <div class="light-wrapper-in-front">
+                                        <div class="light">
+                                            <div class="light-outside"></div>
+                                        </div>
+                                    </div>
+                                    <div class="light-wrapper">
+                                        <div class="light">
+                                            <div class="light-inside"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                id="w-node-_7a405be8-0a26-057e-3bd3-7289f3f9886f-29e967df"
+                                class="experience-wrapper">
+                                <div
+                                    id="w-node-_7a405be8-0a26-057e-3bd3-7289f3f98870-29e967df"
+                                    class="experience-card">
+                                    <a href="/product/gummy-bear"
+                                        class="link-block-6 w-inline-block">
+                                        <div class="experience-card-content">
+                                            <div
+                                                class="experience-card-text-holder padding">
+                                                <div class="card-title"><em
+                                                        class="italic-text-3">Power-Up
+                                                        in a Gummy</em></div>
+                                                <div
+                                                    class="experience-paragraph-holder">
+                                                    <p><em>A delicious way to
+                                                            fuel your body with
+                                                            protein and creatine
+                                                            – Alluvi Gummy Bears
+                                                            are a quick,
+                                                            convenient solution
+                                                            to stay on top of
+                                                            daily nutrients. No
+                                                            scoops. No shakes.
+                                                            Just
+                                                            results.</em></p>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="experience-card-image-holder"><img
+                                                    src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/689b4605ae16814f19427dcb_68922e37fb646dfb29e968cd_protein.jpg"
+                                                    loading="lazy" alt
+                                                    class="experience-card-image" /></div>
+                                        </div>
+                                    </a>
+                                    <div class="light-wrapper-in-front">
+                                        <div class="light">
+                                            <div class="light-outside"></div>
+                                        </div>
+                                    </div>
+                                    <div class="light-wrapper">
+                                        <div class="light">
+                                            <div class="light-inside"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="integration" class="section">
+            <div data-w-id="c78f219d-acfe-cf0c-7273-cb7eb8df08a1"
+                class="effortlessly-integration-section">
+                <div class="container">
+                    <div class="effortlessly-integration-container">
+                        <div class="center-title">
+                            <div class="title-holder">
+                                <div class="fade-in-move-on-scroll">
+                                    <h1 class="title"><strong>No prep. No
+                                            hassle.<br /> Just precision
+                                            dosing.</strong></h1>
+                                </div>
+                                <div class="fade-in-move-on-scroll">
+                                    <div class="experience-paragraph-holder">
+                                        <p>Alluvi pens are supplied ready-to-use
+                                            – no mixing, no
+                                            guesswork.<br />Developed for
+                                            controlled research applications,
+                                            each unit features fixed
+                                            pre-measured volumes to support
+                                            consistency and reliability during
+                                            laboratory
+                                            evaluation.<br />Not for human or
+                                            veterinary consumption.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="effortlessly-integration-wrapper">
+                    <div class="iphone-holder-effortlessly-integration">
+                        <div
+                            class="effortlessly-integration---iphone-holder"><img
+                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96873_iPhone%2014%20Pro%20%E2%80%93%20Space%20Black.webp"
+                                loading="eager" sizes="100vw"
+                                srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96873_iPhone%252014%2520Pro%2520%25E2%2580%2593%2520Space%2520Black-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96873_iPhone%2014%20Pro%20%E2%80%93%20Space%20Black.webp 800w"
+                                alt class="iphone-image v2" />
+                            <div class="iphone-screen"><img
+                                    src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968b7_Dashboard.png"
+                                    loading="eager" alt
+                                    class="iphone-screen-image v2" /></div>
+                            <div class="iphone-drop-shadow low"></div>
+                        </div>
+                    </div>
+                    <div class="logo-holder-effortlessly-integration">
+                        <div class="logo-holder"><img
+                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein.png"
+                                loading="lazy" alt
+                                sizes="(max-width: 1920px) 100vw, 1920px, 100vw"
+                                srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein-p-1080.png 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein-p-1600.png 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein.png 1920w"
+                                class="logo-image" /><img
+                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein.png"
+                                loading="lazy" alt
+                                sizes="(max-width: 1920px) 100vw, 1920px, 100vw"
+                                srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein-p-1080.png 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein-p-1600.png 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968de_protein.png 1920w"
+                                class="logo-image blured" /></div>
+                        <div class="logo-holder"><img
+                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit.png"
+                                loading="lazy" alt
+                                sizes="(max-width: 1920px) 100vw, 1920px, 100vw"
+                                srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit-p-1080.png 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit-p-1600.png 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit.png 1920w"
+                                class="logo-image" /><img
+                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit.png"
+                                loading="lazy" alt
+                                sizes="(max-width: 1920px) 100vw, 1920px, 100vw"
+                                srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit-p-1080.png 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit-p-1600.png 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968df_shilajit.png 1920w"
+                                class="logo-image blured" /></div>
+                        <div class="logo-holder"><img
+                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine.png"
+                                loading="lazy" alt
+                                sizes="(max-width: 1920px) 100vw, 1920px, 100vw"
+                                srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine-p-1080.png 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine-p-1600.png 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine.png 1920w"
+                                class="logo-image" /><img
+                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine.png"
+                                loading="lazy" alt
+                                sizes="(max-width: 1920px) 100vw, 1920px, 100vw"
+                                srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine-p-1080.png 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine-p-1600.png 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d4_creatine.png 1920w"
+                                class="logo-image blured" /></div>
+                    </div>
+                    <div class="light-holder"></div>
+                    <div class="workflow-section">
+                        <div class="fade-in-move-on-scroll">
+                            <div class="card-title">Track Metrics. Refine
+                                Research.</div>
+                        </div>
+                        <div class="fade-in-move-on-scroll">
+                            <div class="experience-paragraph-holder">
+                                <p>From peptide pens to supplement gummies,
+                                    Alluvi’s systems support the collection of
+                                    research data, structured logging, and
+                                    weekly measurement summaries – enabling
+                                    consistent evaluation as part of controlled
+                                    research and development
+                                    programs.<br />Not for human or veterinary
+                                    consumption.</p>
+                            </div>
+                        </div>
+                        <div class="line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="features" class="section">
+            <div class="sticky-section">
+                <div class="container wide-container">
+                    <div class="w-layout-grid grid-6-col">
+                        <div
+                            id="w-node-_0f99c55c-aef0-ebd9-f690-9830ff12bd17-29e967df"
+                            class="trusted-content">
+                            <div class="content-sticky">
+                                <div class="fade-in-on-scroll">
+                                    <h1 class="title smaller"><strong>Proven
+                                            Data. Backed by
+                                            Research.</strong><br /></h1>
+                                </div>
+                                <div class="fade-in-on-scroll">
+                                    <p>Published studies have investigated GLP-1
+                                        multi-agonist compounds under controlled
+                                        conditions.<br />Alluvi supplies
+                                        Retatrutide pens exclusively for
+                                        laboratory research and
+                                        development.<br />Not for human or
+                                        veterinary consumption.<br /><br />All
+                                        figures are derived from third party
+                                        published studies and are shown only for
+                                        academic context. All Alluvi products
+                                        are supplied strictly for laboratory
+                                        research purposes.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            id="w-node-_0f99c55c-aef0-ebd9-f690-9830ff12bd1f-29e967df"
+                            class="trusted-content trusted-list">
+                            <div class="trusted-overlay-container">
+                                <div class="trusted-white-overlay"></div>
+                            </div>
+                            <div class="trusted-item">
+                                <div class="trusted-item-header">
+                                    <h2 class="trusted-no">22.5%</h2>
+                                    <div class="card-title">loss in weight using
+                                        Retatrutide</div>
+                                </div>
+                                <div class="fade-in-on-scroll">
+                                    <p>Reference value drawn from published
+                                        research on GLP-1 multi-agonist
+                                        compounds.<br />Provided strictly as
+                                        scientific context.</p>
+                                </div>
+                            </div>
+                            <div class="trusted-item">
+                                <div class="trusted-item-header">
+                                    <h2 class="trusted-no">6oo</h2>
+                                    <div class="card-title"><strong>Clinical
+                                            Study based on 600 calorie reduction
+                                            in daily intake</strong></div>
+                                </div>
+                                <div class="fade-in-on-scroll">
+                                    <p>Participants consumed fewer calories per
+                                        day without being instructed to diet –
+                                        driven by decreased appetite and satiety
+                                        signaling.<br />Provided strictly as
+                                        scientific context.</p>
+                                </div>
+                            </div>
+                            <div class="trusted-item">
+                                <div class="trusted-item-header">
+                                    <h2 class="trusted-no">28%</h2>
+                                    <div class="card-title"><strong>Reported
+                                            increased energy levels in
+                                            trials</strong></div>
+                                </div>
+                                <div class="fade-in-on-scroll">
+                                    <p>Reported value in published research
+                                        relating to GLP-1 multi-agonist
+                                        compounds.<br />Provided strictly as a
+                                        scientific reference point.</p>
+                                </div>
+                            </div>
+                            <div class="trusted-item last">
+                                <div class="trusted-item-header">
+                                    <h2 class="trusted-no">18.3
+                                        <strong>KG</strong></h2>
+                                </div>
+                                <div class="fade-in-on-scroll">
+                                    <p>Average weight loss during clinical trial
+                                        period of <strong>48 weeks</strong> on
+                                        high-dose
+                                        Retatrutide.<br /><br />Example data
+                                        point referenced in peer-reviewed
+                                        studies for GLP-1
+                                        multi-agonists.<br />Alluvi does not
+                                        promote
+                                        or imply medical use of its
+                                        products.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="App-coming-soon" class="section">
+            <div class="container">
+                <div class="effortlessly-integration-container">
+                    <div class="center-title">
+                        <div class="title-holder">
+                            <div class="fade-in-move-on-scroll">
+                                <h1 class="title">The Alluvi AI App is Coming
+                                    Soon</h1>
+                            </div>
+                            <div class="fade-in-move-on-scroll">
+                                <div class="experience-paragraph-holder">
+                                    <p>Start your free trial soon and see how
+                                        easy it is to track, manage, and
+                                        optimize your time.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="download-badge-holder">
+                        <div class="download-badge-container"><a
+                                href="https://applestore.com" target="_blank"
+                                class="download-badge-button w-inline-block"><img
+                                    src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96802_App%20Store%20badge.svg"
+                                    loading="lazy" alt
+                                    class="download-badge-image" /></a>
+                            <a
+                                href="https://googleplay.com" target="_blank"
+                                class="download-badge-button w-inline-block"><img
+                                    src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96819_Mobile%20App%20Store%20Badge.svg"
+                                    loading="lazy" alt
+                                    class="download-badge-image" /></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div data-w-id="d95b58db-0fc5-f212-3174-acbf7385172b"
+                class="dark-and-light-mode-holder">
+                <div class="dark-and-light-mode-container">
+                    <div class="dark-and-light-mode-sticky">
+                        <div class="dark-mode-holder">
+                            <div class="center-iphone">
+                                <div class="dark-mode-hand-holder"><img
+                                        src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9684e_Iphone%20In%20Hand.webp"
+                                        loading="eager" sizes="100vw"
+                                        srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9684e_Iphone%2520In%2520Hand-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9684e_Iphone%2520In%2520Hand-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9684e_Iphone%20In%20Hand.webp 848w"
+                                        alt class="dark-mode-hand" />
+                                    <div class="dark-mode-app-holder"><img
+                                            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96853_Home%20screen.png"
+                                            loading="eager" alt
+                                            class="dark-mode-app" /></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="white-mode-holder">
+                            <div class="center-iphone">
+                                <div class="dark-mode-hand-holder"><img
+                                        src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9684e_Iphone%20In%20Hand.webp"
+                                        loading="eager" sizes="100vw"
+                                        srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9684e_Iphone%2520In%2520Hand-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9684e_Iphone%2520In%2520Hand-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9684e_Iphone%20In%20Hand.webp 848w"
+                                        alt class="dark-mode-hand" />
+                                    <div class="dark-mode-app-holder"><img
+                                            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968b6_Home%20screen%20white.png"
+                                            loading="eager" alt
+                                            class="dark-mode-app" /></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="sign-up" class="section">
+            <div class="cards-section">
+                <div class="container">
+                    <div class="center-title">
+                        <div class="title-holder">
+                            <div class="fade-in-move-on-scroll">
+                                <h1 class="title black-text">More than
+                                    peptides.<br />A Complete Research
+                                    Platform.</h1>
+                            </div>
+                            <div class="fade-in-move-on-scroll">
+                                <div class="experience-paragraph-holder">
+                                    <p class="black-text">From research-grade
+                                        compounds to structured data collection
+                                        and nutritional analysis – Alluvi
+                                        provides an integrated system designed
+                                        for controlled research and development
+                                        programs.<br />Not for human or
+                                        veterinary consumption.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cards-grid-holder">
+                        <div class="cards-grid">
+                            <div
+                                id="w-node-fc8765e5-00fe-9e2a-d8f7-edcc2476991c-29e967df"
+                                data-w-id="fc8765e5-00fe-9e2a-d8f7-edcc2476991c"
+                                style="-webkit-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+                                class="card-background">
+                                <div class="card-container">
+                                    <div class="card-image-holder _01"><img
+                                            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968fe_Adobe%20Express%20-%20file.png"
+                                            loading="eager" width="Auto"
+                                            sizes="(max-width: 4096px) 100vw, 4096px"
+                                            alt
+                                            srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968fe_Adobe%2520Express%2520-%2520file-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968fe_Adobe%2520Express%2520-%2520file-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968fe_Adobe%2520Express%2520-%2520file-p-1080.png 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968fe_Adobe%2520Express%2520-%2520file-p-1600.png 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968fe_Adobe%2520Express%2520-%2520file-p-2000.png 2000w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968fe_Adobe%2520Express%2520-%2520file-p-2600.png 2600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968fe_Adobe%2520Express%2520-%2520file-p-3200.png 3200w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968fe_Adobe%20Express%20-%20file.png 4096w"
+                                            class="card-image" /></div>
+                                    <div class="card-text-holder">
+                                        <div
+                                            class="card-title black-text"><strong>Consistency
+                                                is key</strong></div>
+                                        <div
+                                            class="experience-paragraph-holder">
+                                            <p
+                                                style="opacity:0;-webkit-transform:translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+                                                class="black-text"><em>Stay on
+                                                    track with monthly research
+                                                    supply boxes.</em></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                id="w-node-eb39f325-8859-6038-bc3c-ab144f9640eb-29e967df"
+                                class="two-cards-holder">
+                                <div
+                                    data-w-id="be56302e-1fa4-fbab-bfdf-1115daa8830e"
+                                    style="-webkit-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+                                    class="card-background">
+                                    <div class="card-container _02">
+                                        <div class="card-text-holder _02">
+                                            <div
+                                                class="card-title black-text"><strong
+                                                    class="bold-text-2">Precision
+                                                    Pens</strong><br /></div>
+                                            <div
+                                                class="experience-paragraph-holder _02">
+                                                <p
+                                                    style="opacity:0;-webkit-transform:translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+                                                    class="black-text"><em
+                                                        class="italic-text">Pre-filled
+                                                        Retatrutide systems –
+                                                        sleek, pre-measured, and
+                                                        designed for evaluation
+                                                        in controlled research
+                                                        settings only.</em></p>
+                                            </div>
+                                        </div>
+                                        <div
+                                            style="-webkit-transform:translate3d(0, 81px, 0) scale3d(1.1, 1.1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 81px, 0) scale3d(1.1, 1.1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 81px, 0) scale3d(1.1, 1.1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 81px, 0) scale3d(1.1, 1.1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0"
+                                            class="card-image-holder _02"></div>
+                                    </div>
+                                </div>
+                                <div
+                                    data-w-id="747e597c-b48f-be9e-1070-ea3f40f0f06a"
+                                    style="-webkit-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+                                    class="card-logo-holder">
+                                    <div
+                                        data-w-id="e24e52c4-7e25-85b9-f3af-94bdde39da9b"
+                                        class="card-logo-wrapper">
+                                        <div
+                                            style="opacity:0;-webkit-transform:translate3d(0, 0, 0) scale3d(1.3, 1.3, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1.3, 1.3, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1.3, 1.3, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1.3, 1.3, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+                                            class="card-logo-container"><img
+                                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9689f_Alluvi%20logo%20black.png"
+                                                loading="lazy" width="100"
+                                                height="Auto" alt
+                                                srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9689f_Alluvi%2520logo%2520black-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9689f_Alluvi%2520logo%2520black-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e9689f_Alluvi%20logo%20black.png 1326w"
+                                                sizes="100px"
+                                                class="card-logo" /></div>
+                                    </div>
+                                    <div class="card-bg-image-holder"><img
+                                            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96851_Card%20Image%2003.webp"
+                                            loading="lazy" sizes="100vw"
+                                            srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96851_Card%2520Image%252003-p-500.jpg 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96851_Card%2520Image%252003-p-800.jpg 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96851_Card%2520Image%252003-p-1080.jpg 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96851_Card%2520Image%252003-p-1600.jpg 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96851_Card%20Image%2003.webp 1710w"
+                                            alt class="card-bg-image" /></div>
+                                </div>
+                            </div>
+                            <div
+                                id="w-node-_5ab5adbc-57c9-c9b0-3c74-19cd092f35c9-29e967df"
+                                data-w-id="5ab5adbc-57c9-c9b0-3c74-19cd092f35c9"
+                                style="-webkit-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+                                class="card-background">
+                                <div class="card-container">
+                                    <div class="card-text-holder">
+                                        <div
+                                            class="card-title black-text"><strong>Smart
+                                                Tracking</strong></div>
+                                    </div>
+                                    <div
+                                        style="-webkit-transform:translate3d(0, 81px, 0) scale3d(1.1, 1.1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 81px, 0) scale3d(1.1, 1.1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 81px, 0) scale3d(1.1, 1.1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 81px, 0) scale3d(1.1, 1.1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0"
+                                        class="card-iphone-holder">
+                                        <div class="iphone-card"><img
+                                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96873_iPhone%2014%20Pro%20%E2%80%93%20Space%20Black.webp"
+                                                loading="lazy" sizes="100vw"
+                                                srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96873_iPhone%252014%2520Pro%2520%25E2%2580%2593%2520Space%2520Black-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96873_iPhone%2014%20Pro%20%E2%80%93%20Space%20Black.webp 800w"
+                                                alt
+                                                class="iphone-image v2 v3 v4" />
+                                            <div class="iphone-screen"><img
+                                                    src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968b7_Dashboard.png"
+                                                    loading="lazy" alt
+                                                    class="iphone-screen-image card tracking" /></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cards-second-grid">
+                            <div
+                                id="w-node-a35a09e7-c458-1b18-3c0b-22d3f8e3b5ec-29e967df"
+                                data-w-id="a35a09e7-c458-1b18-3c0b-22d3f8e3b5ec"
+                                style="opacity:0;-webkit-transform:translate3d(0, 25px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 25px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 25px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 25px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+                                class="card-background">
+                                <div class="card-container">
+                                    <div class="card-image-holder"><img
+                                            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d8_collagen.png"
+                                            loading="lazy"
+                                            sizes="(max-width: 1920px) 100vw, 1920px, 100vw"
+                                            srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d8_collagen-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d8_collagen-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d8_collagen-p-1080.png 1080w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d8_collagen-p-1600.png 1600w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968d8_collagen.png 1920w"
+                                            alt
+                                            class="simple-card-image" /></div>
+                                    <div class="card-text-holder">
+                                        <div
+                                            class="card-title black-text"><strong>Supplement
+                                                Support</strong></div>
+                                        <div
+                                            class="experience-paragraph-holder">
+                                            <p class="black-text"><em>Daily
+                                                    gummies for wellness
+                                                    research applications –
+                                                    curated for structured
+                                                    evaluation of
+                                                    nutrition-focused compounds
+                                                    in controlled study
+                                                    settings.</em></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                id="w-node-aa5ee5b0-8a13-ffdb-f51c-ccb42c8c497a-29e967df"
+                                data-w-id="aa5ee5b0-8a13-ffdb-f51c-ccb42c8c497a"
+                                style="opacity:0;-webkit-transform:translate3d(0, 25px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 25px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 25px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 25px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+                                class="card-background">
+                                <div class="card-container">
+                                    <div class="card-image-holder"><img
+                                            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96834_Automatic%20reports.webp"
+                                            loading="lazy" sizes="100vw"
+                                            srcset="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96834_Automatic%2520reports-p-500.png 500w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96834_Automatic%2520reports-p-800.png 800w, https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e96834_Automatic%20reports.webp 1480w"
+                                            alt
+                                            class="simple-card-image" /></div>
+                                    <div class="card-text-holder">
+                                        <div
+                                            class="card-title black-text"><strong>Science-Backed
+                                                Protocols</strong></div>
+                                        <div
+                                            class="experience-paragraph-holder">
+                                            <p class="black-text"><em>Our
+                                                    compounds and supplements
+                                                    are supplied for R&amp;D
+                                                    purposes only, with a
+                                                    foundation in published
+                                                    scientific literature, not
+                                                    consumer trends.</em></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="container">
+                <div class="footer-flex-container">
+                    <div class="footer-brand-content"><a href="/"
+                            data-w-id="a91eae88-2cd2-a6a2-03b1-a73f4b02afe9"
+                            aria-current="page"
+                            class="footer-logo-link w-inline-block w--current"><img
+                                src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/68922e37fb646dfb29e968f3_Alluvi%20logo%20black543.svg"
+                                width="100" height="75" alt
+                                class="footer-image" /></a></div>
+                    <div
+                        id="Footer-List-compelte"
+                        class="footer-list-complete"><a href="/shop.html"
+                            class="link-3">Shop</a><a href="/about-us.html"
+                            class="link-4">About Us</a><a href="/"
+                            aria-current="page"
+                            class="link-9 w--current">Home</a></div>
+                    <div class="div-block-9"><a href="/press-release.html"
+                            class="link-8 _11">Press Release</a><a
+                            href="/refund-policy.html" class="link-8">Refund
+                            Policy</a><a href="/shipping-policy.html"
+                            class="link-5">Shipping Policy</a></div>
+                    <div class="div-block-10"><a href="/privacy-policy.html"
+                            class="link-7">Privacy Policy</a><a
+                            href="/terms.html"
+                            class="link-6">Terms Of Service</a>
+                        <div class="text-block-2">Alluvi Healthcare ©2025</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script
+            src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=68922e37fb646dfb29e967e3"
+            type="text/javascript"
+            integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0="
+            crossorigin="anonymous"></script>
+        <script
+            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/js/webflow.schunk.c79f6de1775533b0.js"
+            type="text/javascript"></script>
+        <script
+            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/js/webflow.schunk.600cfd035fc2bc99.js"
+            type="text/javascript"></script>
+        <script
+            src="https://cdn.prod.website-files.com/68922e37fb646dfb29e967e3/js/webflow.c5e0a137.b8a6e29272caeaab.js"
+            type="text/javascript"></script>
+        <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Only show the popup if it hasn't been shown yet in this session
+            if (!sessionStorage.getItem("alluviPopupShown")) {
+                // Trigger the Webflow interaction manually
+                Webflow.require('ix2').init();
+
+                // Mark as shown
+                sessionStorage.setItem("alluviPopupShown", "true");
+            } else {
+                // Hide the popup completely if it's already been shown
+                const popup = document.getElementById("popup-wrapper");
+                if (popup) popup.style.display = "none";
+            }
         });
-      });
     </script>
+    </body>
 
-    <!-- DOSING SECTION -->
-    <section class="alluvi-dosing-section">
-      <div class="showcase-text">
-        <h1 class="alluvi-dosing-subtitle">Just precision dosing.</h1>
-
-        <p class="alluvi-dosing-text">
-          Pens are supplied ready-to-use — no mixing, no guesswork.<br />
-          Fixed pre-measured volumes ensure consistency for lab evaluation.<br />
-          Not for human or veterinary consumption.
-        </p>
-      </div>
-
-      <!-- IMAGE STRIP -->
-      <div class="three-bg-wrapper">
-        <img src="images/left.png" class="bg-img" alt />
-        <img src="images/middle.png" class="bg-img" alt />
-        <img src="images/right.png" class="bg-img" alt />
-
-        <!-- PHONE MOCKUP -->
-        <div class="phone-wrapper">
-          <img src="images/smart.png" class="phone-frame" alt />
-        </div>
-      </div>
-
-      <!-- ⭐ DIVIDER LINE ADDED HERE -->
-      <div class="dosing-divider"></div>
-
-      <!-- METRICS -->
-      <div class="metrics-section">
-        <h2>Track Metrics. Refine Research.</h2>
-        <p>
-          Systems support structured logging, summarised measurements,<br />
-          and consistency for controlled research programs.<br />
-          Not for human or veterinary consumption.
-        </p>
-      </div>
-    </section>
-
-    <!-- LABS SECTION -->
-    <section class="alluvi-labs-section">
-      <h1 class="alluvi-labs-title">Alluvi <span>Labs</span></h1>
-      <p class="alluvi-labs-sub">Engineered for research<br />precision.</p>
-    </section>
-
-    <section class="proven-section">
-      <div class="proven-scroll-container">
-        <!-- LEFT FIXED COLUMN -->
-        <div class="proven-left sticky-left">
-          <h1 class="proven-title">
-            Proven Data.<br />
-            Backed by<br />
-            Research.
-          </h1>
-
-          <p class="proven-desc">
-            Published studies show GLP-1 multi-agonist performance under
-            controlled testing conditions.<br />
-            Alluvi supplies pens only for laboratory research.<br />
-            Not for human or veterinary consumption.
-          </p>
-
-          <p class="proven-small">
-            Figures are academic references only and not related to Alluvi
-            products' effect.
-          </p>
-        </div>
-
-        <!-- RIGHT SCROLLABLE STATS -->
-        <div class="proven-right scroll-content">
-          <div class="stat-block">
-            <div class="stat-left"><h2 class="stat-number">22.5%</h2></div>
-            <div class="stat-right">
-              <h3 class="stat-title">loss in weight using Retatrutide</h3>
-              <p class="stat-desc">
-                Scientific reference based on published GLP-1 research.
-              </p>
-            </div>
-          </div>
-
-          <div class="stat-block">
-            <div class="stat-left"><h2 class="stat-number">600</h2></div>
-            <div class="stat-right">
-              <h3 class="stat-title">Calorie reduction per day</h3>
-              <p class="stat-desc">Measured in controlled studies.</p>
-            </div>
-          </div>
-
-          <div class="stat-block">
-            <div class="stat-left"><h2 class="stat-number">28%</h2></div>
-            <div class="stat-right">
-              <h3 class="stat-title">Reported increased energy</h3>
-              <p class="stat-desc">Published study context only.</p>
-            </div>
-          </div>
-
-          <div class="stat-block">
-            <div class="stat-left"><h2 class="stat-number">18.3 KG</h2></div>
-            <div class="stat-right">
-              <h3 class="stat-title">Average weight loss (48 weeks)</h3>
-              <p class="stat-desc">Peer-reviewed GLP-1 data reference.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WRAPPER CONTROLLING THE SCROLL RANGE -->
-    <div class="phone-sticky-wrapper">
-      <!-- SECTION 1 — APP COMING SOON -->
-      <section class="alluvi-app-section">
-        <h1 class="app-title">The Alluvi AI App is</h1>
-        <h2 class="app-subtitle">Coming Soon</h2>
-
-        <p class="app-desc">
-          Track, manage, and optimize your time — all in one platform.
-        </p>
-
-        <div class="app-buttons">
-          <a href="#" class="store-btn"><img src="images/appstore.svg" /></a>
-          <a href="#" class="store-btn"><img src="images/playstore.svg" /></a>
-        </div>
-      </section>
-
-      <!-- STICKY PHONE SECTION -->
-      <div class="sticky-phone">
-        <img
-          src="images/iphone-hand.png"
-          class="sticky-phone-img"
-          id="stickyPhone"
-        />
-        <img src="images/whitescreen.png" class="sticky-white-img" />
-      </div>
-
-      <!-- SECTION 3 — EMPTY SPACE FOR SCROLL -->
-      <section class="research-platform-section"></section>
-    </div>
-    <section class="research-platform-section-two">
-      <div class="container rp-container-8">
-        <h1 class="rp-title-two">
-          More than peptides.<br />
-          A Complete Research<br />
-          Platform.
-        </h1>
-
-        <p class="rp-desc-two">
-          Alluvi provides structured data collection and nutrition analysis.<br />
-          Not for human or veterinary consumption.
-        </p>
-
-        <div class="row g-4">
-          <!-- 3 Columns -->
-          <div class="col-md-3">
-            <div class="feature-card-two">
-              <img src="images/box.png" class="feature-img-two" />
-              <h3 class="feature-title-two">Consistency is key</h3>
-              <p class="feature-text-two">Monthly research supply boxes.</p>
-            </div>
-          </div>
-
-          <!-- 6 Columns -->
-          <div class="col-md-6">
-            <div class="inner-card-wrapper">
-              <!-- First Card (Text Only) -->
-              <div class="feature-card-two">
-                <h3 class="feature-title-two">Precision Pens</h3>
-                <p class="feature-text-two">
-                  Pre-filled Retatrutide systems – sleek, pre-measured, and
-                  designed for evaluation in controlled research settings only.
-                </p>
-              </div>
-
-              <!-- Second Card (Image Only) -->
-              <div class="feature-card-two image-card">
-                <img src="images/bglogo.png" class="feature-img-wide-two" />
-              </div>
-            </div>
-          </div>
-
-          <!-- 3 Columns -->
-          <div class="col-md-3">
-            <div class="feature-card-two">
-              <h3 class="feature-title-two">Smart Tracking</h3>
-              <img src="images/smart.png" class="feature-img-tall-two" />
-            </div>
-          </div>
-
-          <!-- Next Row -->
-          <div class="col-md-4">
-            <div class="feature-card-two">
-              <img src="images/collagen.png" class="feature-img-two" />
-              <h3 class="feature-title-two">Supplement Support</h3>
-              <p class="feature-text-two">
-                Daily gummies for controlled study settings.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-4">
-            <div class="feature-card-two">
-              <img src="images/circle.webp" class="feature-img-two" />
-              <h3 class="feature-title-two">Science-Backed</h3>
-              <p class="feature-text-two">Supplied strictly for R&D.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- JS FOR AUTO-HIDE PHONE -->
-    <script>
-      document.addEventListener("scroll", () => {
-        const phone = document.getElementById("stickyPhone");
-        const hideSection = document.getElementById("hidePhoneSection");
-
-        const rect = hideSection.getBoundingClientRect();
-
-        // If Section 4 enters screen → hide phone
-        if (rect.top <= 200) {
-          phone.classList.add("hide-phone");
-        } else {
-          phone.classList.remove("hide-phone");
-        }
-      });
-    </script>
-
-    <footer class="py-5 bg-white text-dark">
-      <div class="container">
-        <div class="row text-center">
-          <div class="col-md-3 mb-3 text-center">
-            <a href="home.html">
-              <img
-                src="images/logo.svg"
-                alt="ALLUVI Logo"
-                style="width: 120px; height: auto"
-              />
-            </a>
-          </div>
-
-          <div class="col-md-3 mb-3">
-            <a href="shop.html" class="footer-link d-block mb-1">Shop</a>
-            <a href="about-us.html" class="footer-link d-block mb-1"
-              >About Us</a
-            >
-            <a href="index.html" class="footer-link fw-bold d-block mb-1"
-              >Home</a
-            >
-          </div>
-
-          <div class="col-md-3 mb-3">
-            <a href="press-release.html" class="footer-link d-block mb-1"
-              >Press Release</a
-            >
-            <a href="refund-policy.html" class="footer-link d-block mb-1"
-              >Refund Policy</a
-            >
-            <a href="shipping-policy.html" class="footer-link d-block mb-1"
-              >Shipping Policy</a
-            >
-          </div>
-
-          <div class="col-md-3 mb-3">
-            <a href="privacy-policy.html" class="footer-link d-block mb-1"
-              >Privacy Policy</a
-            >
-            <a href="terms.html" class="footer-link fw-bold d-block mb-1"
-              >Terms Of Service</a
-            >
-            <p class="mt-3">Alluvi Healthcare ©2025</p>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-    <script>
-      const screens = [
-        document.getElementById("screen0"),
-        document.getElementById("screen1"),
-        document.getElementById("screen2"),
-      ];
-
-      let lastIndex = 0;
-      let changeDistance = 150; // scroll per image change
-
-      window.addEventListener("scroll", () => {
-        let index =
-          Math.floor(window.scrollY / changeDistance) % screens.length;
-
-        if (index !== lastIndex) {
-          screens[lastIndex].style.opacity = 0;
-          screens[index].style.opacity = 1;
-          lastIndex = index;
-        }
-      });
-    </script>
-  </body>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </html>
